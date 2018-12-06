@@ -1,58 +1,111 @@
 setti inn alla routera og switch setti inn serial ljósleiðara og internet og tengdi fiber og serial á milli routera 
 TENGINGAR
+
 Varða-Main er G9/0 - G9/0 hjá Skólavarða- internal
+
 Skólavarða- internal er G8/0 - G9/0 Hjá skólavarða-Edge
+
 skólavarða-Edge G9/1 - G8/0 á fake internetinu
+
 er svo tengdur með 2 serial portum S7/0 - s7/0
+
 og s6/0 - s8/0 á Hafnarfjordur-edge
+
 svo tengdur s5/0 - s8/0
+
 og s4/0 - s7/0 á Héteigsvegur-edge
+
 Varða-Main(G0/1) - (g0/1) Varda-Distribution
+
 Varda-Dist (Fa0/2) -(Fa0/3) Varda-3. hæð
+
 Varda-Dist (Fa0/1) -(Fa0/4) Varda-2. hæð
+
 Varda-Dist (Fa0/3) -(Fa0/3) Varda-1. hæð
+
 Varda-3. hæð(Fa0/1)-(g0/1) stofa301
+
 Varda-3. hæð(Fa0/2)-(g0/1)stofa 302
+
 Varda-1. hæð(Fa0/1)-(g0/1)stofa 101
+
 Varda-1. hæð(Fa0/2)-(g0/1)stofa 102
+
 Varda-2. hæð(Fa0/1)-(g0/1)stofa 201
+
 Varda-2. hæð(Fa0/3)-(g0/1)stofa 202
+
 Varda-2. hæð(Fa0/2)-(fa0/1)starfsmenn
+
 Hafnafjordur-Edge (G9/0) - (G0/1) hafnafjordur-main
+
 hafnafjordur-main(Fa0/1)-(g0/1) hfj-Tölvustofa1
+
 hafnafjordur-main(Fa0/2)-(g0/1) hfj-Tölvustofa2
+
 hafnafjordur-main(Fa0/3)-(g0/1) hfj-Tölvustofa3
+
 hafnafjordur-main(Fa0/4)-(g0/1) hfj-Skrifstofa
-Hátegisvegur-edge (G9/0)-(G0/1) Háteigisvegur-main
+
+átegisvegur-edge (G9/0)-(G0/1) Háteigisvegur-main
+
 Háteigisvegur-main(Fa0/1)-(g0/1) ht- Tölvustofa1
+
 Háteigisvegur-main(Fa0/2)-(g0/1) ht- Tölvustofa1
+
 Háteigisvegur-main(Fa0/3)-(g0/1) ht- Tölvustofa1
+
 Háteigisvegur-main(Fa0/4)-(g0/1) ht-Skrifstofa
+
 Skólavarda-internal(G7/0)-(G0/1)Skólavarda-Skrifstofa
+
 Skólavarda-internal(G6/0)-(G0/4)Skólavarda-Servers
 V1PC1(FA0)-(FA0/2)stofa101
+
 V1PC2(FA0)-(FA0/13)stofa101
+
 V1PC3(FA0)-(FA0/2)stofa102
+
 V1PC4(FA0)-(FA0/13)stofa102
+
 V3PC1(FA0)-(FA0/2)stofa301
+
 V3PC2(FA0)-(FA0/13)stofa301
+
 V3PC3(FA0)-(FA0/2)stofa302
+
 V3PC4(FA0)-(FA0/13)stofa302
-V2PC1(FA0)-(FA0/2)stofa201
+
+2PC1(FA0)-(FA0/2)stofa201
+
 V2PC2(FA0)-(FA0/13)stofa201
+
 V2PC3(FA0)-(FA0/2)stofa202
+
 V2PC4(FA0)-(FA0/13)stofa202
+
 V2STAR(FA0)-(FA0/2)starfsmenn
+
 HFJPC1(fa0)-(fa0/2)Tölvustofa1
+
 HFJPC2(fa0)-(fa0/13)Tölvustofa1
+
 HFJPC3(fa0)-(fa0/2)Tölvustofa2
+
 HFJPC4(fa0)-(fa0/13)Tölvustofa2
+
 HFJPC5(fa0)-(fa0/2)Tölvustofa3
+
 HFJPC6(fa0)-(fa0/13)Tölvustofa3
+
 HFJSKR(fa0)-(fa0/2)Skrifstofa
+
 HTPC1(fa0)-(fa0/2)Tölvustofa1
+
 HTPC2(fa0)-(fa0/13)Tölvustofa1
+
 HTPC3(fa0)-(fa0/2)Tölvustofa2
+
 HTPC4(fa0)-(fa0/13)Tölvustofa2
 HTPC5(fa0)-(fa0/2)Tölvustofa3
 HTPC6(fa0)-(fa0/13)Tölvustofa3
